@@ -19,8 +19,7 @@ Untuk melakukan akses terhadap website ini dibutuhkan perangkat sebagai berikut:
 2.  No. KTP
 3.  Kode Pin
 ## Fitur Website Layanan Mandiri
-1. [Panduan install OpenSID]MANDIRI LOGIN
-[Panduan install OpenSID](Panduan-Install-OpenSID)
+1. [Panduan install OpenSID](Mandiri-Login)
 2. MANDIRI DAFTAR
 3. MANDIRI LUPA PIN
 4. MANDIRI BERANDA
