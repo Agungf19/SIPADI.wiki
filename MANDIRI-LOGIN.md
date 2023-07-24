@@ -1,6 +1,6 @@
 <h1 align="center">Mandiri Login</h1>
 
-<center>![image](https://github.com/Agungf19/SIPADI/assets/43205017/8037d6bd-2c03-46e1-be02-8f618b703256)</center>
+![image](https://github.com/Agungf19/SIPADI/assets/43205017/8037d6bd-2c03-46e1-be02-8f618b703256)
 
 Mandiri Login merupakan halaman yang digunakan untuk memverifikasi data pengguna yang menggunakan layanan mandiri. Layanan mandiri hanya bisa digunakan oleh pengguna/warga yang terdaftar pada layanan mandiri
 Untuk mengakses layanan mandiri warga bisa dengan masuk melalui tautan berikut : https://pojokwatu.id/layanan-mandiri atau https://pojokwatu.id/layanan-mandiri/masuk
