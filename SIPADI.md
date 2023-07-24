@@ -20,7 +20,7 @@ Untuk melakukan akses terhadap website ini dibutuhkan perangkat sebagai berikut:
 3.  Kode Pin
 ## Fitur Website Layanan Mandiri
 1. [MANDIRI LOGIN](Mandiri-Login)
-2. MANDIRI DAFTAR
+2. [MANDIRI DAFTAR](Mandiri-Daftar)
 3. MANDIRI LUPA PIN
 4. MANDIRI BERANDA
    * CETAK BIODATA
