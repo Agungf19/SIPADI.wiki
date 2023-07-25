@@ -32,7 +32,7 @@ Untuk melakukan akses terhadap website ini dibutuhkan perangkat sebagai berikut:
    * [ARSIP SURAT](Mandiri-Surat)
 7. [MANDIRI PESAN (KIRIM PESAN, PESAN MASUK, PESAN KELUAR)](Mandiri-Pesan)
 8. [MANDIRI LAPAK](Mandiri-Lapak)
-9. MANDIRI BANTUAN SOSIAL
-10. MANDIRI KEHADIRAN PERANGKAT DESA
-11. MANDIRI SURVEI KEPUASAN
-12. MANDIRI PENGANDUAN MASYARAKAT
+9. [MANDIRI BANTUAN SOSIAL](Mandiri-Bantuan-Sosial)
+10. [MANDIRI KEHADIRAN PERANGKAT DESA](Mandiri-Bantuan)
+11. [MANDIRI SURVEI KEPUASAN](Mandiri-Survei-Kepuasan)
+12. [MANDIRI PENGANDUAN MASYARAKAT](Mandiri-Pengaduan)
