@@ -24,3 +24,6 @@ makan akan muncul hasilnya sebagai berikut
 
 ![image](https://github.com/Agungf19/SIPADI/assets/43205017/80f03e1e-23f5-4f9d-a25e-45fe1bef20ab)
 
+
+
+_**Catatan : untuk pengguna awal layanan mandiri dihaaruskan untuk menggati PIN standar demi keamanan data anda.**_
