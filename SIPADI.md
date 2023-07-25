@@ -22,7 +22,7 @@ Untuk melakukan akses terhadap website ini dibutuhkan perangkat sebagai berikut:
 1. [MANDIRI LOGIN](Mandiri-Login)
 2. [MANDIRI DAFTAR](Mandiri-Daftar)
 3. [MANDIRI LUPA PIN](Mandiri-Lupa-Pin)
-4. MANDIRI BERANDA
+4. [MANDIRI BERANDA](Mandiri-Beranda)
    * CETAK BIODATA
    * CETAK SALINAN KK
 5. MANDIRI PROFIL
