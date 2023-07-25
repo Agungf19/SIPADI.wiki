@@ -26,7 +26,7 @@ Untuk melakukan akses terhadap website ini dibutuhkan perangkat sebagai berikut:
    * [CETAK BIODATA](Mandiri-Beranda)
    * [CETAK SALINAN KK](Mandiri-Beranda)
 5. [MANDIRI PROFIL](Mandiri-Profil)
-6. MANDIRI SURAT
+6. [MANDIRI SURAT](Mandiri-Surat)
    * UPLOAD BERKAS PENDUDUK (KK, KTP DAN BERKAS YANG BERKAITAN)
    * MEMBUAT SURAT (PENGANTAR, KETERANGAN DLL)
    * ARSIP SURAT
