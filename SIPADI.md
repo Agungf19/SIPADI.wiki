@@ -21,7 +21,7 @@ Untuk melakukan akses terhadap website ini dibutuhkan perangkat sebagai berikut:
 ## Fitur Website Layanan Mandiri
 1. [MANDIRI LOGIN](Mandiri-Login)
 2. [MANDIRI DAFTAR](Mandiri-Daftar)
-3. MANDIRI LUPA PIN
+3. [MANDIRI LUPA PIN](Mandiri-Lupa-Pin)
 4. MANDIRI BERANDA
    * CETAK BIODATA
    * CETAK SALINAN KK
