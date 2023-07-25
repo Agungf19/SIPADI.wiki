@@ -1,4 +1,4 @@
-<h1 align="center">Mandiri Bantuan</h1>
+<h1 align="center">Mandiri Bantuan Sosial</h1>
 
 ![image](https://github.com/Agungf19/SIPADI/assets/43205017/115d8b8f-7598-493a-ab47-17f3df5f4945)
 
