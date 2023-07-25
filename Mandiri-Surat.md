@@ -37,6 +37,7 @@ Arsip Surat digunakan untuk menampilkan daftar surat yg pernah dibuat dan sudah 
 ![image](https://github.com/Agungf19/SIPADI/assets/43205017/f2c18958-1236-4e4d-be4d-2483480ff88a)
 
 5. Permohonan Surat
+
 fitur ini digunakan untuk mengetahui status surat kita sudah pada tahap apa, apakah sudah diperiksa, apakah sudah jadi atau belum
 
 ![image](https://github.com/Agungf19/SIPADI/assets/43205017/5b38713c-0713-4a4f-bfb5-b457b86eed18)
