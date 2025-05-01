@@ -32,6 +32,6 @@ Untuk melakukan akses terhadap website ini dibutuhkan perangkat sebagai berikut:
 7. [MANDIRI PESAN (KIRIM PESAN, PESAN MASUK, PESAN KELUAR)](Mandiri-Pesan)
 8. [MANDIRI LAPAK](Mandiri-Lapak)
 9. [MANDIRI BANTUAN SOSIAL](Mandiri-Bantuan-Sosial)
-10. [MANDIRI KEHADIRAN PERANGKAT DESA](Mandiri-Bantuan)
+10. [MANDIRI KEHADIRAN PERANGKAT DESA](Mandiri-Kehadiran)
 11. [MANDIRI SURVEI KEPUASAN](Mandiri-Survei-Kepuasan)
 12. [MANDIRI PENGANDUAN MASYARAKAT](Mandiri-Pengaduan)
