@@ -10,7 +10,7 @@ Kemudian mengisi data yang dibutuhkan:
 4. Tanggal lahir;
 5. PIN.
 
-Warga yang akan mendaftar akun layanan mandiri wajib mengunggah persyaratan yang telah ditetapkan berupa scan KTP, scan KK, dan foto selfie dengan membawa KTP sebagai dokumen verifikasi oleh pihak operator desa bahwa yang melakukan pendaftaran layanan mandiri secara online benar pemilik KTP yang bersangkutan. Dokumen yang diunggah berupa file gif, jpg, jpeg, png dan ukuran maksimal 1024 kb.
+Warga yang akan mendaftar akun layanan mandiri wajib mengunggah persyaratan yang telah ditetapkan berupa scan KTP, scan KK, dan foto selfie dengan membawa KTP sebagai dokumen verifikasi oleh pihak operator desa bahwa yang melakukan pendaftaran layanan mandiri secara online benar pemilik KTP yang bersangkutan. Dokumen yang diunggah berupa file gif, jpg, jpeg, png dan ukuran maksimal 1024 kb / 1 mb.
 
 ## Gagal Daftar Akun Layanan Mandiri
 Apabila warga dalam melakukan pendaftaran akun layanan mandiri mengalami gagal atau tidak dapat mendaftar maka menghubungi operator desa untuk konfirmasi penyebab gagal atau dapat melakukan pendaftaran secara offline dengan datang ke kantor desa.
