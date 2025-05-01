@@ -2,7 +2,6 @@
 ## Pendahuluan
 Website resmi Sistem Informasi Palayanan Digital selanjutnya disebut dengan SIPADI merupakan media layanan yang bersifat daring atau online yang saat ini digunakan untuk memberikan kemudahan baik bagi desa maupun masyarakat meliputi :
 * Layanan publik
-* Layanan publik
 * Berita dan agenda desa
 * Pengelolaan anggaran desa
 * Informasi pembangunan
